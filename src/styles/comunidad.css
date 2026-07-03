@@ -1,0 +1,96 @@
+.primer-tit{
+    text-align: center;
+    background-color: black;
+    line-height: 2.5;
+    font-size: 2rem;
+}
+
+.coachs-class{
+    display: flex;
+    padding: 50px;
+    justify-content: space-evenly;
+}
+
+
+.indy-class{
+    display: flex;
+    margin: 20px;
+    flex-direction: column;
+    align-items: center;
+    background-color: #740808;
+    border-radius: 17px;
+}
+
+.indy-class h4{
+    font-size: 19px;
+}
+
+.img-class{
+    height: 300px;
+    width: 300px;
+    border-radius: 0%;
+}
+
+.titulo-comu{
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 50px;
+}
+
+.span-comu{
+    background-color: black;
+    padding: 10px;
+    font-size: 2rem;
+}
+
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.galeria img{
+    width: 100%;
+    padding: 2px;
+    background-color: black;
+}
+
+
+.titulo-video{
+    margin-top: 104px;
+    text-align: center;
+}
+
+.video-2{
+    text-align: center;
+     margin-top: 4rem;
+}
+
+video{
+    height: 500px;
+}
+
+#carouselComunidad {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+#carouselComunidad img {
+    height: 683px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#comunidad h2 {
+    display: table;
+    margin: 40px auto;
+    padding: 15px 40px;
+    background-color: #000;
+    color: white;
+    border-left: 5px solid #c00000;
+    border-right: 5px solid #c00000;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
